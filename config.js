@@ -17,7 +17,7 @@ window.SITE_CONFIG = {
   phoneDisplay: "+27 82 443 9138 (082 443 9138)",
   phoneTel: "tel:+27824439138",
   email: "hello@helpeachother.world",
-  town: "[Your Town]",
+  town: "West Beach, Cape Town",
   visitRadiusKm: 15,
   hoursBadge: "Weekdays, 10:00 – 15:00 SAST",
   hoursShort: "10:00–15:00 SAST",
