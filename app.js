@@ -123,11 +123,7 @@
 
     renderClientAppQr(clientAppUrl, clientApp.qrAlt);
 
-    const title = document.querySelector("title");
-    if (title && config.brandName) {
-      title.textContent =
-        config.brandName + (config.domain ? " · " + config.domain : "");
-    }
+    // Keep the SEO <title> from index.html (do not replace it with brand · domain).
 
     const founderPhoto = config.founderPhoto || {};
     const photoSrc = (founderPhoto.src || config.photoPath || "").trim();
