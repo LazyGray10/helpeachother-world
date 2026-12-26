@@ -77,6 +77,37 @@
     setText("[data-config='hoursFooter']", config.hoursFooter);
     setText("[data-config='year']", config.year);
     setText("[data-config='visitRadiusKm']", config.visitRadiusKm);
+    setText("[data-config='serviceArea']", config.serviceArea);
+
+    const youtube = config.youtube || {};
+    const embedUrl = safeHttpUrl(youtube.embedUrl);
+    const mainUrl = safeHttpUrl(youtube.mainUrl);
+    const shortUrl = safeHttpUrl(youtube.shortUrl);
+    const mainTitle = youtube.mainTitle || "Help Each Other";
+
+    setText("[data-config='youtube.mainTitle']", youtube.mainTitle);
+    setText("[data-config='youtube.shortTitle']", youtube.shortTitle);
+
+    document.querySelectorAll("[data-youtube-embed]").forEach(function (frame) {
+      if (embedUrl) frame.setAttribute("src", embedUrl);
+      frame.setAttribute("title", mainTitle);
+    });
+
+    document.querySelectorAll("[data-config-href='youtube.mainUrl']").forEach(function (el) {
+      if (mainUrl) {
+        el.setAttribute("href", mainUrl);
+        el.setAttribute("target", "_blank");
+        el.setAttribute("rel", "noopener noreferrer");
+      }
+    });
+
+    document.querySelectorAll("[data-config-href='youtube.shortUrl']").forEach(function (el) {
+      if (shortUrl) {
+        el.setAttribute("href", shortUrl);
+        el.setAttribute("target", "_blank");
+        el.setAttribute("rel", "noopener noreferrer");
+      }
+    });
 
     const pay = config.scanToPay || {};
     setText("[data-config='scanToPay.label']", pay.label);
@@ -188,6 +219,32 @@
   }
 
 
+  function setupPricing() {
+    const buttons = document.querySelectorAll("[data-price-toggle]");
+    const panels = document.querySelectorAll("[data-price-panel]");
+    if (!buttons.length) return;
+
+    function show(region) {
+      buttons.forEach(function (button) {
+        const active = button.getAttribute("data-price-toggle") === region;
+        button.setAttribute("aria-pressed", active ? "true" : "false");
+      });
+      panels.forEach(function (panel) {
+        const active = panel.getAttribute("data-price-panel") === region;
+        panel.classList.toggle("hidden", !active);
+        panel.hidden = !active;
+      });
+    }
+
+    buttons.forEach(function (button) {
+      button.addEventListener("click", function () {
+        show(button.getAttribute("data-price-toggle"));
+      });
+    });
+
+    show("za");
+  }
+
   function setupFaq() {
     const items = document.querySelectorAll("[data-faq-item]");
     items.forEach(function (item) {
@@ -217,5 +274,6 @@
 
   applyConfig();
   setupMenu();
+  setupPricing();
   setupFaq();
 })();

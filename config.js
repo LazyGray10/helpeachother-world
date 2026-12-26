@@ -2,6 +2,7 @@
  * Site details for Help Each Other.
  * Change the values below, save, and refresh the page.
  * To swap in a newer photo, replace assets/brent-gray.jpg or change founderPhoto.src.
+ * To swap the homepage videos, change the youtube IDs and URLs below.
  */
 window.SITE_CONFIG = {
   brandName: "Help Each Other",
@@ -19,10 +20,20 @@ window.SITE_CONFIG = {
   email: "hello@helpeachother.world",
   town: "West Beach, Cape Town",
   visitRadiusKm: 15,
+  serviceArea: "South Africa",
   hoursBadge: "Weekdays, 10:00 – 15:00 SAST",
   hoursShort: "10:00–15:00 SAST",
   hoursFooter: "Weekdays, 10:00–15:00 SAST",
   year: 2026,
+  youtube: {
+    mainId: "rquNRcOY-Qs",
+    mainTitle: "Help Each Other",
+    mainUrl: "https://www.youtube.com/watch?v=rquNRcOY-Qs",
+    embedUrl: "https://www.youtube-nocookie.com/embed/rquNRcOY-Qs",
+    shortId: "Xw22s78h6Go",
+    shortTitle: "Help Each Other — 60-second version",
+    shortUrl: "https://www.youtube.com/shorts/Xw22s78h6Go",
+  },
   scanToPay: {
     qrPath: "assets/scan-to-pay-qr.png",
     qrAlt: "FNB Scan to Pay QR code for REMOTE IT SERVICES",

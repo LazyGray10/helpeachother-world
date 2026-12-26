@@ -454,6 +454,32 @@ a:hover {
   font-size: 1.12rem;
 }
 
+.toggle {
+  display: inline-flex;
+  padding: 5px;
+  border-radius: 999px;
+  background: var(--paper);
+  border: 1px solid var(--line-strong);
+  margin: 0;
+}
+
+.toggle button {
+  min-height: 46px;
+  padding: 8px 16px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink-soft);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.toggle button[aria-pressed="true"] {
+  background: var(--accent);
+  color: #fff;
+}
+
 .price-toolbar {
   display: flex;
   flex-wrap: wrap;
@@ -980,7 +1006,16 @@ a:hover {
     height: min(222px, 70vw);
   }
 
+  .toggle {
+    width: 100%;
+  }
 
+  .toggle button {
+    flex: 1;
+    padding: 8px 10px;
+    font-size: 0.95rem;
+    white-space: nowrap;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1187,4 +1222,82 @@ a:hover {
   border-top: 1px solid var(--line);
   color: var(--accent-deep) !important;
   font-weight: 700;
+}
+
+.section-video {
+  padding-top: 28px;
+}
+
+.video-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #1f2b27;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.video-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.video-fallback,
+.video-short {
+  margin: 16px 0 0;
+  color: var(--ink-soft);
+}
+
+.video-short {
+  margin-top: 8px;
+}
+
+.audience-grid,
+.village-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.plain-list {
+  margin: 12px 0 0;
+  padding-left: 1.2rem;
+  color: var(--ink-soft);
+}
+
+.plain-list li + li {
+  margin-top: 8px;
+}
+
+.village-grid .card p + p,
+.village-grid .card .plain-list + p {
+  margin-top: 12px;
+}
+
+.village-actions {
+  margin-top: 18px;
+}
+
+@media (min-width: 760px) {
+  .audience-grid,
+  .village-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .audience-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 980px) {
+  .nav-desktop {
+    gap: 16px;
+  }
+
+  .nav-desktop a {
+    font-size: 0.95rem;
+  }
 }
