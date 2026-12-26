@@ -392,8 +392,7 @@ a:hover {
 
 .card-grid,
 .ethos-grid,
-.guard-grid,
-.backer-grid {
+.guard-grid {
   display: grid;
   gap: 16px;
 }
@@ -532,22 +531,6 @@ a:hover {
 .price-card.featured {
   border-color: var(--accent);
   box-shadow: var(--shadow);
-}
-
-.badge {
-  display: inline-block;
-  margin-bottom: 10px;
-  padding: 4px 10px;
-  border-radius: 999px;
-  background: var(--accent);
-  color: #fff;
-  font-size: 0.85rem;
-  font-weight: 700;
-}
-
-.badge.draft {
-  background: #f4ead8;
-  color: #6d542c;
 }
 
 .price-card.pledge {
@@ -956,7 +939,6 @@ a:hover {
   .card-grid,
   .ethos-grid,
   .guard-grid,
-  .backer-grid,
   .price-grid,
   .reviews,
   .contact-card,
@@ -1129,6 +1111,24 @@ a:hover {
 
 .price.price-text {
   font-size: 1.7rem;
+}
+
+.care-plan-note {
+  margin: 22px 0 0;
+  padding: 16px 20px;
+  background: var(--bg-warm);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  color: var(--ink-soft);
+}
+
+.care-plan-note p {
+  margin: 0;
+}
+
+.care-plan-note a {
+  font-weight: 700;
+  white-space: nowrap;
 }
 
 .pif-strip {
