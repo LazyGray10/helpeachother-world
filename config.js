@@ -36,7 +36,7 @@ window.SITE_CONFIG = {
     url: "https://help-with-brent.apps.grok.bot",
     title: "Get the Help App on Your Phone",
     description:
-      "Put Help with Brent on your phone's Home Screen — tap one button to message Brent on WhatsApp when your TV, Wi-Fi, computer, or phone needs help (no typing required).",
+      "Add Help with Brent to your Home Screen and tap one button to message Brent on WhatsApp.",
     buttonLabel: "Get the Help App",
     qrPath: "assets/help-app-qr.png",
     qrAlt: "QR code that opens the Help with Brent phone app",

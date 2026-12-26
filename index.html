@@ -80,7 +80,7 @@
               "closes": "15:00"
             }
           ],
-          "priceRange": "R199–R1,600 / $19–$250"
+          "priceRange": "R500–R1,500"
         },
         {
           "@type": "FAQPage",
@@ -92,15 +92,31 @@
               "name": "What are the support hours?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Support runs weekdays, 10:00–15:00 SAST. Sessions are calm and unhurried. If you message outside those hours, the reply comes on the next weekday. There is no 24/7 promise."
+                "text": "Support runs weekdays, 10:00–15:00 SAST. If you message outside those hours, the reply comes on the next weekday."
               }
             },
             {
               "@type": "Question",
-              "name": "How do membership and credits work?",
+              "name": "How does remote help with AnyDesk work, and is it safe?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Membership is R199 or $19 a month, capped at 30 people. It gives ongoing access, priority weekday booking, and the member credit rate. A single member credit is a 30-minute remote session. The 4-credit bundle lasts 12 months. A walk-up session is for anyone, with no membership required."
+                "text": "When a remote session is agreed, you open AnyDesk and accept the request. A connection can only start when you accept it. You watch everything on screen and stay in control, and you can end the session at any time."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How does payment work?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The price is agreed before we start, and the price shown is the full price — no VAT added. In South Africa you can pay by FNB Scan to Pay or by EFT, using your invoice number or name as the reference."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What if it's just a quick question?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Just send it on WhatsApp. Sometimes a short reply is enough. If it needs a session, we agree the plan and price before we start."
               }
             },
             {
@@ -108,31 +124,7 @@
               "name": "What is the weekly pay-it-forward slot?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "It is a community pledge. Contribute in the way that fits you—by helping someone else, sharing a guide, offering a skill or surplus, or introducing someone who can back the work."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What does “working with AI” mean here?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "It means people helping each other get comfortable with everyday tech, and learning to work alongside AI with confidence. The community is for humans supporting humans. Client names, accounts, and files stay on Brent's hardware and are never sent to public AI services."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How is my privacy protected?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Client names, accounts, and files stay 100% local on Brent's hardware. They are never sent to public AI services. For a remote session, a connection can only start when you open AnyDesk and accept the request. You watch the screen and stay in control."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Why are there member and credit limits?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "The community stays at a maximum of 30 individual members, and no more than 8 owed credits at any time. That keeps the help personal, and the weekday hours honest."
+                "text": "One free session each week for someone who genuinely can't pay in cash. Instead, pass the help on to someone else or introduce a friend to the community."
               }
             }
           ]
@@ -160,13 +152,13 @@
           <span class="brand-domain" data-config="domain">helpeachother.world</span>
         </a>
         <nav class="nav-desktop" aria-label="Primary">
+          <a href="#help">How I help</a>
           <a href="#how-it-works">How it works</a>
           <a href="#pricing">Pricing</a>
-          <a href="#help-app">Help App</a>
-          <a href="#pay">Pay</a>
-          <a href="#backers">Backers</a>
+          <a href="#pay">Pay &amp; App</a>
           <a href="#about">About</a>
           <a href="#faq">FAQ</a>
+          <a href="#contact">Contact</a>
         </nav>
         <div class="header-actions">
           <a
@@ -194,12 +186,10 @@
         </div>
       </div>
       <nav class="nav-mobile wrap" id="mobile-nav" data-menu-panel aria-label="Mobile">
+        <a href="#help">How I help</a>
         <a href="#how-it-works">How it works</a>
         <a href="#pricing">Pricing</a>
-        <a href="#help-app">Help App</a>
-        <a href="#pay">Pay</a>
-        <a href="#backers">Backers</a>
-        <a href="#pay-it-forward">Pay it forward</a>
+        <a href="#pay">Pay &amp; App</a>
         <a href="#about">About</a>
         <a href="#faq">FAQ</a>
         <a href="#contact">Contact</a>
@@ -212,6 +202,7 @@
     </header>
 
     <main id="main">
+      <!-- 1. Opening -->
       <section class="hero" id="top">
         <div class="wrap hero-grid">
           <figure class="founder-portrait founder-portrait-hero" data-founder-photo>
@@ -221,6 +212,8 @@
               alt="Brent Gray — Help Each Other"
               width="112"
               height="112"
+              loading="eager"
+              fetchpriority="high"
             />
             <figcaption data-config="founderPhoto.caption">Brent Gray<br />West Beach, Cape Town</figcaption>
           </figure>
@@ -246,129 +239,94 @@
                 >Message on WhatsApp</a
               >
               <a class="btn btn-secondary" href="#pricing">See pricing</a>
-              <a
-                class="btn btn-secondary"
-                data-config-href="clientApp.url"
-                href="https://help-with-brent.apps.grok.bot"
-                target="_blank"
-                rel="noopener noreferrer"
-                data-config="clientApp.buttonLabel"
-                >Get the Help App</a
-              >
             </div>
           </div>
         </div>
       </section>
 
-      <section class="section" id="ethos">
-        <div class="wrap">
-          <div class="section-intro">
-            <h2>A neighbourly community</h2>
-            <p>
-              The point is simple: sharing is caring. People get help, then help someone else
-              in whatever way fits them.
-            </p>
-          </div>
-          <div class="ethos-grid">
-            <article class="card">
-              <h3>Value first</h3>
-              <p>
-                Help comes before hurry. Sessions are patient, plain-spoken, and paced so
-                nobody feels rushed or talked down to.
-              </p>
-            </article>
-            <article class="card">
-              <h3>Working with AI</h3>
-              <p>
-                Humans supporting each other to get comfortable with everyday tech, and to
-                work alongside AI with confidence.
-              </p>
-            </article>
-            <article class="card">
-              <h3>Pass it on</h3>
-              <p>
-                When a problem is solved, the useful part can be shared again — as a guide, a
-                skill, or a kind introduction.
-              </p>
-            </article>
-          </div>
-        </div>
-      </section>
-
+      <!-- 2. Sound familiar? / How I can help -->
       <section class="section section-alt" id="help">
         <div class="wrap">
           <div class="section-intro">
-            <h2>Ways we help</h2>
-            <p>
-              Everyday tech at home and at a small desk. If something is stuck, send a message
-              and we can take it from there.
-            </p>
+            <h2>Sound familiar?</h2>
           </div>
-          <div class="card-grid">
+          <ul class="quote-pills" aria-label="Things people say when they need help">
+            <li>“It won't turn on.”</li>
+            <li>“It has no sound.”</li>
+            <li>“It won't connect.”</li>
+            <li>“It was there, now it's gone.”</li>
+            <li>“Why does it keep doing this?”</li>
+            <li>“The cable won't fit.”</li>
+            <li>“I think I've lost everything.”</li>
+            <li>“It's not doing what I'm asking.”</li>
+          </ul>
+          <p class="keep-simple">
+            <strong>Keep it simple.</strong> You don't need to know the technical words — just
+            tell me what's happening in plain English, and we'll sort it out calmly together.
+          </p>
+
+          <div class="card-grid help-grid">
             <article class="card">
               <div class="icon-mark" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                  <rect x="3" y="4" width="18" height="12" rx="2" />
-                  <path d="M8 20h8M12 16v4" />
+                  <path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L4 17v3h3l5.3-5.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2-2z" />
                 </svg>
               </div>
-              <h3>Everyday computers &amp; phones</h3>
-              <p>Slowdowns, updates, and the ordinary jobs that should feel simple again.</p>
+              <h3>When something stops working</h3>
+              <p>
+                TVs, phones, laptops, Wi-Fi, sound, printers, missing photos, or anything that
+                suddenly won't play along.
+              </p>
             </article>
             <article class="card">
               <div class="icon-mark" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                  <rect x="3" y="5" width="18" height="14" rx="2" />
-                  <path d="M3 8l9 6 9-6" />
+                  <path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0z" />
+                  <path d="M12 17v4" />
                 </svg>
               </div>
-              <h3>Email, accounts, cloud &amp; backups</h3>
-              <p>Getting into accounts, keeping copies of what matters, and tidying the basics.</p>
+              <h3>Getting set up properly</h3>
+              <p>
+                New devices, moving your stuff over without losing anything, sorting out cables
+                and remotes so everything just works.
+              </p>
             </article>
             <article class="card">
               <div class="icon-mark" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                  <path d="M5 12.5a9 9 0 0 1 14 0" />
-                  <path d="M8 15.5a5 5 0 0 1 8 0" />
-                  <circle cx="12" cy="19" r="1.2" fill="currentColor" stroke="none" />
+                  <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z" />
+                  <path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5" />
                 </svg>
               </div>
-              <h3>Home Wi-Fi &amp; smart-home devices</h3>
-              <p>Dropouts, weak signal, and home devices that need a calm look rather than a guess.</p>
-            </article>
-            <article class="card">
-              <div class="icon-mark" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                  <circle cx="12" cy="12" r="8" />
-                  <path d="M9 12h6M12 9v6" />
-                </svg>
-              </div>
-              <h3>Practical AI coaching</h3>
-              <p>Plain help with everyday AI tools, so people can use them with confidence.</p>
+              <h3>Learning at your own pace</h3>
+              <p>
+                Patient, plain-English walkthroughs whenever you want to feel confident,
+                including practical help using AI in everyday life or work.
+              </p>
             </article>
           </div>
         </div>
       </section>
 
+      <!-- 3. How it works -->
       <section class="section" id="how-it-works">
         <div class="wrap">
           <div class="section-intro">
             <h2>How it works</h2>
-            <p>Four simple steps. You stay in control, and the price is agreed before a session starts.</p>
           </div>
           <div class="steps">
             <article class="step">
               <div class="step-num">1</div>
               <div>
-                <p>Message on WhatsApp with what's stuck.</p>
+                <p>Message Brent on WhatsApp with what's stuck.</p>
               </div>
             </article>
             <article class="step">
               <div class="step-num">2</div>
               <div>
                 <p>
-                  A weekday reply comes between 10:00 and 15:00 SAST. Sometimes a short reply
-                  is enough. If a session is needed, the price is agreed first.
+                  Get a calm weekday reply (10:00–15:00 SAST) — we agree on the plan and price
+                  before we start.
                 </p>
               </div>
             </article>
@@ -376,350 +334,172 @@
               <div class="step-num">3</div>
               <div>
                 <p>
-                  If we connect remotely, you open AnyDesk and accept the request. You watch
-                  everything on screen and stay in control.
+                  Connect remotely with AnyDesk (you watch everything on screen and stay in
+                  control) or meet locally in Cape Town.
                 </p>
               </div>
             </article>
             <article class="step">
               <div class="step-num">4</div>
               <div>
-                <p>
-                  When it is sorted, you get a short plain-English note of what changed. With
-                  your permission, the useful lesson can later become a free Pass It Forward
-                  guide, with names left out.
-                </p>
+                <p>Problem sorted, in plain English — no jargon, no rush.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="anydesk anydesk-inline">
+            <div>
+              <h3>Need AnyDesk?</h3>
+              <p class="muted">Free download for remote sessions.</p>
+            </div>
+            <a
+              class="btn btn-primary"
+              href="https://anydesk.com/en/downloads"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Download AnyDesk</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Simple pricing -->
+      <section class="section section-alt" id="pricing">
+        <div class="wrap">
+          <div class="section-intro">
+            <h2>Simple pricing</h2>
+          </div>
+
+          <div class="price-toolbar">
+            <p class="price-note">Full price — no VAT added. Agreed before we start.</p>
+          </div>
+
+          <div class="price-grid">
+            <article class="price-card featured">
+              <h3>Remote Session</h3>
+              <p class="price">R500 <span>for 30 min</span></p>
+              <p class="price-then">then <strong>R900 / hour</strong></p>
+              <p>Quick fixes, troubleshooting, or 1-on-1 coaching from anywhere via AnyDesk.</p>
+            </article>
+            <article class="price-card">
+              <h3>Local House Visit</h3>
+              <p class="price">R1,100 <span>for the first hour</span></p>
+              <p>
+                Within <span data-config="visitRadiusKm">15</span> km of
+                <span data-config="town">West Beach, Cape Town</span> — longer jobs negotiable,
+                let's chat.
+              </p>
+            </article>
+            <article class="price-card">
+              <h3>Business / Ongoing Care</h3>
+              <p class="price">R1,500 <span>for the first hour</span></p>
+              <p>
+                For small businesses, clubs, or ongoing personal or team care — let's chat
+                about what fits.
+              </p>
+              <p class="monthly-line">Monthly care plans available — let's chat.</p>
+            </article>
+          </div>
+
+          <p class="pif-strip">
+            <strong>Weekly pay-it-forward slot (Free):</strong> One free session each week for
+            someone who genuinely can't pay in cash — instead, pass the help on to someone else
+            or introduce a friend to the community.
+          </p>
+        </div>
+      </section>
+
+      <!-- 5. Phone Help App & Pay Online -->
+      <section class="section" id="pay">
+        <div class="wrap">
+          <div class="section-intro">
+            <h2>Phone Help App &amp; Pay Online</h2>
+          </div>
+
+          <div class="pay-app-grid">
+            <article class="help-app-card help-app-stacked">
+              <div class="help-app-copy">
+                <p class="eyebrow">On your phone</p>
+                <h3 data-config="clientApp.title">Get the Help App on Your Phone</h3>
+                <p data-config="clientApp.description">
+                Add Help with Brent to your Home Screen and tap one button to message Brent on
+                WhatsApp.
+              </p>
+                <a
+                  class="btn btn-primary"
+                  data-config-href="clientApp.url"
+                  href="https://help-with-brent.apps.grok.bot"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-config="clientApp.buttonLabel"
+                  >Get the Help App</a
+                >
+              </div>
+              <figure class="help-app-qr-card">
+                <img
+                  class="help-app-qr"
+                  data-client-app-qr
+                  data-config-src="clientApp.qrPath"
+                  src="assets/help-app-qr.png"
+                  alt="QR code that opens the Help with Brent phone app"
+                  width="222"
+                  height="222"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figcaption>On a computer? Scan this with your phone camera.</figcaption>
+              </figure>
+            </article>
+
+            <article class="pay-online-card">
+              <p class="eyebrow">Pay online</p>
+              <h3>Pay Online / Scan to Pay</h3>
+              <p class="pay-intro">
+                Scan with your banking app, or pay by EFT. Use your invoice number or name as
+                the reference.
+              </p>
+              <div class="pay-inner">
+                <figure class="pay-qr-block">
+                  <img
+                    class="pay-qr"
+                    data-config-src="scanToPay.qrPath"
+                    src="assets/scan-to-pay-qr.png"
+                    alt="FNB Scan to Pay QR code for REMOTE IT SERVICES"
+                    width="228"
+                    height="228"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <figcaption data-config="scanToPay.label">Scan to Pay — REMOTE IT SERVICES</figcaption>
+                </figure>
+                <div class="pay-eft-block">
+                  <h4>Pay by EFT</h4>
+                  <dl class="eft-list">
+                    <div>
+                      <dt>Bank</dt>
+                      <dd data-config="scanToPay.bankName">FNB</dd>
+                    </div>
+                    <div>
+                      <dt>Account name</dt>
+                      <dd data-config="scanToPay.accountName">Remote Solar Services</dd>
+                    </div>
+                    <div>
+                      <dt>Account number</dt>
+                      <dd data-config="scanToPay.accountNumber">62573951376</dd>
+                    </div>
+                    <div>
+                      <dt>Universal Branch Code</dt>
+                      <dd data-config="scanToPay.branchCode">250655</dd>
+                    </div>
+                  </dl>
+                </div>
               </div>
             </article>
           </div>
         </div>
       </section>
 
-      <section class="section section-alt" id="guardrails">
-        <div class="wrap">
-          <div class="section-intro">
-            <h2>Hours, guardrails, and privacy</h2>
-            <p>Clear limits keep the help personal, honest, and calm.</p>
-          </div>
-          <div class="guard-grid">
-            <article class="card">
-              <h3>Weekday hours</h3>
-              <p>
-                Support runs weekdays, 10:00–15:00 SAST. Sessions are calm and unhurried.
-                Replies are human, and they come in weekday time.
-              </p>
-            </article>
-            <article class="card">
-              <h3>Small on purpose</h3>
-              <p>
-                Maximum 30 individual members. Maximum 8 total owed credits at any time. There
-                is no 24/7 promise — just honest weekday response times.
-              </p>
-            </article>
-            <article class="card">
-              <h3>Privacy promise</h3>
-              <p>
-                Client names, accounts, and files stay 100% local on Brent's hardware. They
-                are never sent to public AI services.
-              </p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="pricing">
-        <div class="wrap">
-          <div class="section-intro">
-            <h2>Transparent individual rates</h2>
-            <p>Clear prices for people. Choose South Africa or international to see the right list.</p>
-          </div>
-
-          <div class="price-toolbar">
-            <p class="price-note">Full price — no VAT added. Paid before we connect.</p>
-            <div class="toggle" role="group" aria-label="Pricing region">
-              <button type="button" data-price-toggle="za" aria-pressed="true">South Africa (ZAR)</button>
-              <button type="button" data-price-toggle="abroad" aria-pressed="false">International (USD)</button>
-            </div>
-          </div>
-
-          <div class="price-grid" data-price-panel="za">
-            <article class="price-card">
-              <h3>Monthly membership</h3>
-              <p class="price">R199 <span>/ month</span></p>
-              <p>
-                Ongoing access, priority weekday booking, and the member credit rate. Capped
-                at 30 members.
-              </p>
-            </article>
-            <article class="price-card">
-              <h3>Single member credit</h3>
-              <p class="price">R450</p>
-              <p>A 30-minute remote session.</p>
-            </article>
-            <article class="price-card featured">
-              <span class="badge">Best value</span>
-              <h3>4-credit bundle</h3>
-              <p class="price">R1,600</p>
-              <p>Valid 12 months. R400 per 30-minute session.</p>
-            </article>
-            <article class="price-card">
-              <h3>Walk-up remote session</h3>
-              <p class="price">R650</p>
-              <p>A 30-minute session. No membership required.</p>
-            </article>
-            <article class="price-card">
-              <h3>Local house visit</h3>
-              <p class="price">R900 <span>or 3 credits</span></p>
-              <p>
-                Up to 60 minutes, within <span data-config="visitRadiusKm">15</span> km of
-                <span data-config="town">West Beach, Cape Town</span>.
-              </p>
-            </article>
-            <article class="price-card pledge">
-              <h3>Weekly pay-it-forward slot</h3>
-              <p class="price">Community pledge</p>
-              <p>A weekly opening held for help that is given forward, in the way that fits.</p>
-            </article>
-          </div>
-
-          <div class="price-grid hidden" data-price-panel="abroad" hidden>
-            <article class="price-card">
-              <h3>Monthly membership</h3>
-              <p class="price">$19 <span>/ month</span></p>
-              <p>
-                Ongoing access, priority weekday booking, and the member credit rate. Capped
-                at 30 members.
-              </p>
-            </article>
-            <article class="price-card">
-              <h3>Single member credit</h3>
-              <p class="price">$40</p>
-              <p>A 30-minute remote session.</p>
-            </article>
-            <article class="price-card featured">
-              <span class="badge">Best value</span>
-              <h3>4-credit bundle</h3>
-              <p class="price">$150</p>
-              <p>Valid 12 months. $37.50 per 30-minute session.</p>
-            </article>
-            <article class="price-card">
-              <h3>Walk-up remote session</h3>
-              <p class="price">$60</p>
-              <p>A 30-minute session. No membership required.</p>
-            </article>
-            <article class="price-card">
-              <h3>Personal / Solo Care Plan</h3>
-              <p class="price">$250 <span>/ month</span></p>
-              <p>
-                60 minutes included, then $75/hr. Priority weekday booking, 10:00–15:00 SAST.
-              </p>
-            </article>
-            <article class="price-card pledge">
-              <h3>Weekly pay-it-forward slot</h3>
-              <p class="price">Community pledge</p>
-              <p>A weekly opening held for help that is given forward, in the way that fits.</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="help-app">
-        <div class="wrap">
-          <article class="help-app-card">
-            <div class="help-app-copy">
-              <p class="eyebrow">On your phone</p>
-              <h2 data-config="clientApp.title">Get the Help App on Your Phone</h2>
-              <p data-config="clientApp.description">
-                Put Help with Brent on your phone's Home Screen — tap one button to message
-                Brent on WhatsApp when your TV, Wi-Fi, computer, or phone needs help (no
-                typing required).
-              </p>
-              <a
-                class="btn btn-primary"
-                data-config-href="clientApp.url"
-                href="https://help-with-brent.apps.grok.bot"
-                target="_blank"
-                rel="noopener noreferrer"
-                data-config="clientApp.buttonLabel"
-                >Get the Help App</a
-              >
-            </div>
-            <figure class="help-app-qr-card">
-              <img
-                class="help-app-qr"
-                data-client-app-qr
-                data-config-src="clientApp.qrPath"
-                src="assets/help-app-qr.png"
-                alt="QR code that opens the Help with Brent phone app"
-                width="222"
-                height="222"
-                loading="lazy"
-                decoding="async"
-              />
-              <figcaption>On a computer? Scan this with your phone camera.</figcaption>
-            </figure>
-          </article>
-        </div>
-      </section>
-
-      <section class="section section-alt" id="pay">
-        <div class="wrap">
-          <div class="section-intro">
-            <h2>Pay Online / Scan to Pay</h2>
-            <p>
-              South African clients can scan the code with a phone, or pay by EFT. Please use
-              your invoice number or name as the reference.
-            </p>
-          </div>
-
-          <div class="pay-grid">
-            <article class="pay-qr-card">
-              <img
-                class="pay-qr"
-                data-config-src="scanToPay.qrPath"
-                src="assets/scan-to-pay-qr.png"
-                alt="FNB Scan to Pay QR code for REMOTE IT SERVICES"
-                width="228"
-                height="228"
-                loading="lazy"
-                decoding="async"
-              />
-              <h3 data-config="scanToPay.label">Scan to Pay — REMOTE IT SERVICES</h3>
-              <p>
-                On your computer? Open your banking app (FNB, RMB, Capitec, Standard Bank,
-                Nedbank, Absa, SnapScan, or Zapper) on your phone, scan this code, enter the
-                amount, and use your invoice number or name as the reference.
-              </p>
-            </article>
-
-            <article class="pay-eft-card">
-              <h3>Pay by EFT</h3>
-              <p>If you prefer a normal bank transfer, use these details:</p>
-              <dl class="eft-list">
-                <div>
-                  <dt>Bank</dt>
-                  <dd data-config="scanToPay.bankName">FNB</dd>
-                </div>
-                <div>
-                  <dt>Account name</dt>
-                  <dd data-config="scanToPay.accountName">Remote Solar Services</dd>
-                </div>
-                <div>
-                  <dt>Account number</dt>
-                  <dd data-config="scanToPay.accountNumber">62573951376</dd>
-                </div>
-                <div>
-                  <dt>Universal Branch Code</dt>
-                  <dd data-config="scanToPay.branchCode">250655</dd>
-                </div>
-              </dl>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="backers">
-        <div class="wrap">
-          <div class="section-intro">
-            <h2>Community Backers</h2>
-            <p>
-              Retainers for people and teams who want ongoing care, and who help keep a
-              pay-it-forward slot open for someone else. Draft tiers are marked until they are
-              confirmed.
-            </p>
-          </div>
-
-          <div class="price-toolbar">
-            <p class="price-note">Same region as the rates above.</p>
-            <div class="toggle" role="group" aria-label="Backer region">
-              <button type="button" data-price-toggle="za" aria-pressed="true">South Africa (ZAR)</button>
-              <button type="button" data-price-toggle="abroad" aria-pressed="false">International (USD)</button>
-            </div>
-          </div>
-
-          <div class="backer-grid" data-price-panel="za">
-            <article class="price-card">
-              <span class="badge draft">Draft — pending confirmation</span>
-              <h3>Essentials Business Care</h3>
-              <p class="price">R4,500 <span>/ month</span></p>
-              <p>
-                Up to 4 hours a month of remote support, for up to 5 staff. Priority weekday
-                booking, 10:00–15:00 SAST. Monthly backup and security check-in. Extra time
-                R900/hr. Backs 1 pay-it-forward slot a month.
-              </p>
-            </article>
-            <article class="price-card">
-              <span class="badge draft">Draft — pending confirmation</span>
-              <h3>AI &amp; Tech Partner</h3>
-              <p class="price">R8,500 <span>/ month</span></p>
-              <p>
-                Up to 8 hours a month: remote IT, practical AI workflow coaching for the team,
-                and network or smart-office guidance. Priority weekday booking. Extra time
-                R900/hr. Backs 2 pay-it-forward slots a month.
-              </p>
-            </article>
-          </div>
-
-          <div class="backer-grid hidden" data-price-panel="abroad" hidden>
-            <article class="price-card">
-              <h3>Personal / Solo Care Plan</h3>
-              <p class="price">$250 <span>/ month</span></p>
-              <p>
-                60 minutes a month included, then $75/hr. Priority weekday booking,
-                10:00–15:00 SAST.
-              </p>
-            </article>
-            <article class="price-card">
-              <span class="badge draft">Draft — pending confirmation</span>
-              <h3>Small-Team AI &amp; Tech Retainer</h3>
-              <p class="price">$650 <span>/ month</span></p>
-              <p>
-                Up to 5 hours a month of remote IT and practical AI coaching for a small team,
-                aligned with UK and Europe mornings and early afternoons. Extra time $110/hr.
-                Backs 2 pay-it-forward slots a month.
-              </p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="pay-it-forward">
-        <div class="wrap">
-          <div class="section-intro">
-            <h2>Pay it forward</h2>
-            <p>
-              The weekly pay-it-forward slot is a community pledge, not a bill.
-            </p>
-          </div>
-          <blockquote class="pledge-quote">
-            Contribute in the way that fits you—by helping someone else, sharing a guide,
-            offering a skill or surplus, or introducing someone who can back the work.
-          </blockquote>
-          <div class="section-intro" style="margin-top: 36px">
-            <h2>Shared value, over time</h2>
-            <p>
-              The longer view is practical and neighbourly: useful help should keep moving.
-            </p>
-          </div>
-          <div class="ethos-grid">
-            <article class="card">
-              <h3>Pass It Forward guides</h3>
-              <p>
-                Free anonymised guides written from real solved problems, so the next person
-                can get unstuck without starting from scratch.
-              </p>
-            </article>
-            <article class="card">
-              <h3>Everyday surplus</h3>
-              <p>
-                Connecting unused tech and hardware, prepared food, spare energy, and time,
-                skills, or introductions with people who need them.
-              </p>
-            </article>
-          </div>
-        </div>
-      </section>
-
+      <!-- 6. About Brent -->
       <section class="section section-alt" id="about">
         <div class="wrap">
           <div class="about-grid">
@@ -736,50 +516,34 @@
               <figcaption data-config="founderPhoto.caption">Brent Gray<br />West Beach, Cape Town</figcaption>
             </figure>
             <div>
-              <h2>About</h2>
+              <h2>About Brent</h2>
               <p class="bio">
-                <strong>Help Each Other</strong> is a value-first community. The work is
-                neighbourly: patient help, plain English, and room to ask the same question
-                twice. People get comfortable with everyday tech, and with working alongside
-                AI, without being hurried or made to feel small.
+                Hi, I'm <strong><span data-config="ownerName">Brent Gray</span></strong> from
+                <span data-config="town">West Beach, Cape Town</span>. I help people nearby and
+                around the world, calmly and in plain English.
               </p>
               <p class="bio">
-                Sessions are held by <span data-config="ownerName">Brent Gray</span>, with the
-                same care each time. The community is still bigger than any one person. Help
-                is given, then passed on.
+                <strong>Keep it simple</strong> is how I work, and <em>Help Each Other</em> is the
+                spirit behind it: neighbourly help, and passing on what worked.
               </p>
+              <ul class="about-facts">
+                <li><strong>Hours:</strong> <span data-config="hoursFooter">Weekdays, 10:00–15:00 SAST</span></li>
+                <li>
+                  <strong>Privacy promise:</strong> Client names, accounts, and files stay 100%
+                  local on my own hardware. They are never shared or uploaded to public AI
+                  services.
+                </li>
+              </ul>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="section" id="connect">
-        <div class="wrap">
-          <div class="anydesk">
-            <div>
-              <h2>Ready to connect</h2>
-              <p class="muted">
-                When a remote session is agreed, you open AnyDesk on your computer. A
-                connection can only start when you open AnyDesk and accept the request. You
-                watch everything on screen and stay in control.
-              </p>
-            </div>
-            <a
-              class="btn btn-primary"
-              href="https://anydesk.com/en/downloads"
-              target="_blank"
-              rel="noopener noreferrer"
-              >Download AnyDesk</a
-            >
-          </div>
-        </div>
-      </section>
-
-      <section class="section section-alt" id="faq">
+      <!-- 7. FAQ & Contact -->
+      <section class="section" id="faq">
         <div class="wrap">
           <div class="section-intro">
             <h2>FAQ</h2>
-            <p>Straight answers to the questions people usually ask before they get in touch.</p>
           </div>
 
           <div class="faq-list">
@@ -789,22 +553,37 @@
                 <span class="chevron" aria-hidden="true">+</span>
               </button>
               <div class="faq-panel" id="faq-hours" data-faq-panel hidden>
-                Support runs weekdays, 10:00–15:00 SAST. Sessions are calm and unhurried. If
-                you message outside those hours, the reply comes on the next weekday. There is
-                no 24/7 promise.
+                Support runs weekdays, 10:00–15:00 SAST. If you message outside those hours, the reply comes on the next weekday.
+              </div>
+            </article>
+
+            <article class="faq-item" data-faq-item>
+              <button type="button" aria-expanded="false" aria-controls="faq-remote">
+                How does remote help with AnyDesk work, and is it safe?
+                <span class="chevron" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel" id="faq-remote" data-faq-panel hidden>
+                When a remote session is agreed, you open AnyDesk and accept the request. A connection can only start when you accept it. You watch everything on screen and stay in control, and you can end the session at any time.
               </div>
             </article>
 
             <article class="faq-item" data-faq-item>
               <button type="button" aria-expanded="false" aria-controls="faq-pay">
-                How do membership and credits work?
+                How does payment work?
                 <span class="chevron" aria-hidden="true">+</span>
               </button>
               <div class="faq-panel" id="faq-pay" data-faq-panel hidden>
-                Membership is R199 or $19 a month, capped at 30 people. It gives ongoing
-                access, priority weekday booking, and the member credit rate. A single member
-                credit is a 30-minute remote session. The 4-credit bundle lasts 12 months. A
-                walk-up session is for anyone, with no membership required.
+                The price is agreed before we start, and the price shown is the full price — no VAT added. In South Africa you can pay by FNB Scan to Pay or by EFT, using your invoice number or name as the reference.
+              </div>
+            </article>
+
+            <article class="faq-item" data-faq-item>
+              <button type="button" aria-expanded="false" aria-controls="faq-quick">
+                What if it's just a quick question?
+                <span class="chevron" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel" id="faq-quick" data-faq-panel hidden>
+                Just send it on WhatsApp. Sometimes a short reply is enough. If it needs a session, we agree the plan and price before we start.
               </div>
             </article>
 
@@ -814,97 +593,55 @@
                 <span class="chevron" aria-hidden="true">+</span>
               </button>
               <div class="faq-panel" id="faq-pledge" data-faq-panel hidden>
-                It is a community pledge. Contribute in the way that fits you—by helping
-                someone else, sharing a guide, offering a skill or surplus, or introducing
-                someone who can back the work.
-              </div>
-            </article>
-
-            <article class="faq-item" data-faq-item>
-              <button type="button" aria-expanded="false" aria-controls="faq-ai">
-                What does “working with AI” mean here?
-                <span class="chevron" aria-hidden="true">+</span>
-              </button>
-              <div class="faq-panel" id="faq-ai" data-faq-panel hidden>
-                It means people helping each other get comfortable with everyday tech, and
-                learning to work alongside AI with confidence. The community is for humans
-                supporting humans. Client names, accounts, and files stay on Brent's hardware
-                and are never sent to public AI services.
-              </div>
-            </article>
-
-            <article class="faq-item" data-faq-item>
-              <button type="button" aria-expanded="false" aria-controls="faq-security">
-                How is my privacy protected?
-                <span class="chevron" aria-hidden="true">+</span>
-              </button>
-              <div class="faq-panel" id="faq-security" data-faq-panel hidden>
-                Client names, accounts, and files stay 100% local on Brent's hardware. They
-                are never sent to public AI services. For a remote session, a connection can
-                only start when you open AnyDesk and accept the request. You watch the screen
-                and stay in control.
-              </div>
-            </article>
-
-            <article class="faq-item" data-faq-item>
-              <button type="button" aria-expanded="false" aria-controls="faq-limits">
-                Why are there member and credit limits?
-                <span class="chevron" aria-hidden="true">+</span>
-              </button>
-              <div class="faq-panel" id="faq-limits" data-faq-panel hidden>
-                The community stays at a maximum of 30 individual members, and no more than 8
-                owed credits at any time. That keeps the help personal, and the weekday hours
-                honest.
+                One free session each week for someone who genuinely can't pay in cash. Instead, pass the help on to someone else or introduce a friend to the community.
               </div>
             </article>
           </div>
-        </div>
-      </section>
 
-      <section class="section" id="contact">
-        <div class="wrap">
-          <div class="section-intro">
-            <h2>Contact</h2>
-            <p>Send a message when something is stuck. A weekday reply will follow.</p>
-          </div>
-          <div class="contact-card">
-            <p>
-              <strong>WhatsApp</strong><br />
-              <a
-                data-config-href="whatsappUrl"
-                href="https://wa.me/27824439138?text=Hi%2C%20I%20need%20some%20tech%20help"
-                >Message on WhatsApp</a
-              ><br />
-              <a data-config-href="phoneTel" href="tel:+27824439138"
-                ><span data-config="phoneDisplay">+27 82 443 9138 (082 443 9138)</span></a
-              >
-            </p>
-            <p>
-              <strong>Help App</strong><br />
-              <a
-                data-config-href="clientApp.url"
-                href="https://help-with-brent.apps.grok.bot"
-                target="_blank"
-                rel="noopener noreferrer"
-                data-config="clientApp.buttonLabel"
-                >Get the Help App</a
-              >
-            </p>
-            <p>
-              <strong>Email</strong><br />
-              <a data-config-href="email" href="mailto:hello@helpeachother.world"
-                ><span data-config="email">hello@helpeachother.world</span></a
-              >
-            </p>
-            <p>
-              <strong>Hours</strong><br />
-              <span data-config="hoursFooter">Weekdays, 10:00–15:00 SAST</span>
-            </p>
-            <p>
-              <strong>Local visits</strong><br />
-              Within <span data-config="visitRadiusKm">15</span> km of
-              <span data-config="town">West Beach, Cape Town</span>
-            </p>
+          <div class="contact-block" id="contact">
+            <div class="section-intro">
+              <h2>Contact</h2>
+            </div>
+            <div class="contact-card">
+              <p>
+                <strong>WhatsApp</strong><br />
+                <a
+                  data-config-href="whatsappUrl"
+                  href="https://wa.me/27824439138?text=Hi%2C%20I%20need%20some%20tech%20help"
+                  >Message on WhatsApp</a
+                ><br />
+                <a data-config-href="phoneTel" href="tel:+27824439138"
+                  ><span data-config="phoneDisplay">+27 82 443 9138 (082 443 9138)</span></a
+                >
+              </p>
+              <p>
+                <strong>Help App</strong><br />
+                <a
+                  class="btn btn-secondary btn-compact"
+                  data-config-href="clientApp.url"
+                  href="https://help-with-brent.apps.grok.bot"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-config="clientApp.buttonLabel"
+                  >Get the Help App</a
+                >
+              </p>
+              <p>
+                <strong>Email</strong><br />
+                <a data-config-href="email" href="mailto:hello@helpeachother.world"
+                  ><span data-config="email">hello@helpeachother.world</span></a
+                >
+              </p>
+              <p>
+                <strong>Hours</strong><br />
+                <span data-config="hoursFooter">Weekdays, 10:00–15:00 SAST</span>
+              </p>
+              <p>
+                <strong>Local visits</strong><br />
+                Within <span data-config="visitRadiusKm">15</span> km of
+                <span data-config="town">West Beach, Cape Town</span>
+              </p>
+            </div>
           </div>
         </div>
       </section>

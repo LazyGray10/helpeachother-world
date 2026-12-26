@@ -187,31 +187,6 @@
     });
   }
 
-  function setupPricing() {
-    const buttons = document.querySelectorAll("[data-price-toggle]");
-    const panels = document.querySelectorAll("[data-price-panel]");
-    if (!buttons.length) return;
-
-    function show(region) {
-      buttons.forEach(function (button) {
-        const active = button.getAttribute("data-price-toggle") === region;
-        button.setAttribute("aria-pressed", active ? "true" : "false");
-      });
-      panels.forEach(function (panel) {
-        const active = panel.getAttribute("data-price-panel") === region;
-        panel.classList.toggle("hidden", !active);
-        panel.hidden = !active;
-      });
-    }
-
-    buttons.forEach(function (button) {
-      button.addEventListener("click", function () {
-        show(button.getAttribute("data-price-toggle"));
-      });
-    });
-
-    show("za");
-  }
 
   function setupFaq() {
     const items = document.querySelectorAll("[data-faq-item]");
@@ -242,6 +217,5 @@
 
   applyConfig();
   setupMenu();
-  setupPricing();
   setupFaq();
 })();

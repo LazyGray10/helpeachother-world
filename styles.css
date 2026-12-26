@@ -473,31 +473,8 @@ a:hover {
   font-weight: 700;
 }
 
-.toggle {
-  display: inline-flex;
-  padding: 5px;
-  border-radius: 999px;
-  background: var(--paper);
-  border: 1px solid var(--line-strong);
-  margin: 0;
-}
 
-.toggle button {
-  min-height: 46px;
-  padding: 8px 16px;
-  border: 0;
-  border-radius: 999px;
-  background: transparent;
-  color: var(--ink-soft);
-  font: inherit;
-  font-weight: 700;
-  cursor: pointer;
-}
 
-.toggle button[aria-pressed="true"] {
-  background: var(--accent);
-  color: #fff;
-}
 
 .price-grid {
   display: grid;
@@ -1003,16 +980,7 @@ a:hover {
     height: min(222px, 70vw);
   }
 
-  .toggle {
-    width: 100%;
-  }
 
-  .toggle button {
-    flex: 1;
-    padding: 8px 10px;
-    font-size: 0.95rem;
-    white-space: nowrap;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1024,4 +992,199 @@ a:hover {
   .faq-item button span.chevron {
     transition: none;
   }
+}
+
+/* ---- v2 simplified layout additions ---- */
+.quote-pills {
+  list-style: none;
+  margin: 0 0 22px;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.quote-pills li {
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: var(--paper);
+  border: 1px solid var(--line-strong);
+  font-family: var(--font-serif);
+  font-size: 1.12rem;
+  color: var(--ink);
+  line-height: 1.35;
+}
+
+.keep-simple {
+  margin: 0 0 28px;
+  padding: 20px 24px;
+  background: var(--accent-mist);
+  border: 1px solid #cfe0d8;
+  border-left: 5px solid var(--accent);
+  border-radius: var(--radius);
+  font-size: 1.15rem;
+  color: var(--ink-soft);
+}
+
+.keep-simple strong {
+  color: var(--accent-deep);
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+}
+
+.price-then {
+  margin: -6px 0 12px !important;
+  font-size: 1.1rem;
+  color: var(--ink) !important;
+}
+
+.price-then strong {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  font-weight: 600;
+}
+
+.price.price-text {
+  font-size: 1.7rem;
+}
+
+.pif-strip {
+  margin: 22px 0 0;
+  padding: 18px 22px;
+  background: var(--accent-mist);
+  border: 1px solid #cfe0d8;
+  border-radius: var(--radius);
+  color: var(--ink-soft);
+}
+
+.pif-strip strong {
+  color: var(--accent-deep);
+}
+
+.anydesk-inline {
+  margin: 22px 0 0;
+}
+
+.anydesk-inline h3 {
+  margin: 0 0 6px;
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  font-weight: 600;
+}
+
+.anydesk-inline p {
+  margin: 0;
+}
+
+.pay-app-grid {
+  display: grid;
+  gap: 16px;
+  align-items: stretch;
+}
+
+.help-app-card.help-app-stacked {
+  grid-template-columns: 1fr;
+  align-content: start;
+  justify-items: start;
+  box-shadow: none;
+}
+
+.help-app-stacked .help-app-qr-card {
+  justify-self: center;
+}
+
+.help-app-copy h3,
+.pay-online-card > h3 {
+  margin: 0 0 12px;
+  font-family: var(--font-serif);
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.pay-online-card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 24px;
+}
+
+.pay-intro {
+  margin: 0 0 18px;
+  color: var(--ink-soft);
+}
+
+.pay-inner {
+  display: grid;
+  gap: 18px;
+}
+
+.pay-qr-block {
+  margin: 0;
+  text-align: center;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: 16px;
+}
+
+.pay-qr-block figcaption {
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.pay-eft-block h4 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.about-facts {
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 10px;
+  color: var(--ink-soft);
+}
+
+.about-facts strong {
+  color: var(--ink);
+}
+
+.contact-block {
+  margin-top: 48px;
+}
+
+.contact-card .btn {
+  margin-top: 6px;
+}
+
+@media (min-width: 760px) {
+  .help-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .pay-app-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 980px) {
+  .pay-inner {
+    grid-template-columns: auto 1fr;
+    align-items: start;
+  }
+
+  .contact-card {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+
+.monthly-line {
+  margin-top: 12px !important;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  color: var(--accent-deep) !important;
+  font-weight: 700;
 }
