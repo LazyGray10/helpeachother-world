@@ -920,8 +920,8 @@ a:hover {
     grid-template-columns: 160px minmax(0, 1fr);
     grid-template-areas:
       "photo intro"
-      "photo rest"
-      "video video";
+      "video video"
+      "rest rest";
     gap: 18px 28px;
     align-items: start;
   }
