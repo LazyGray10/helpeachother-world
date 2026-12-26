@@ -240,7 +240,7 @@
     <main id="main">
       <!-- 1. Opening -->
       <section class="hero" id="top">
-        <div class="wrap hero-grid">
+        <div class="wrap hero-layout">
           <figure class="founder-portrait founder-portrait-hero" data-founder-photo>
             <img
               data-founder-photo-img
@@ -254,10 +254,49 @@
             <figcaption data-config="founderPhoto.caption">Brent Gray<br />West Beach, Cape Town</figcaption>
           </figure>
 
-          <div>
+          <div class="hero-intro">
             <p class="hero-badge">Real human help — you deal directly with Brent Gray</p>
             <p class="eyebrow">Sharing is caring</p>
             <h1>Calm tech help for retirement villages across South Africa</h1>
+          </div>
+
+          <div class="hero-video" id="watch">
+            <p class="eyebrow">Watch first</p>
+            <h2 data-config="youtube.mainTitle">Help Each Other</h2>
+            <div class="video-frame">
+              <iframe
+                data-youtube-embed
+                src="https://www.youtube-nocookie.com/embed/rquNRcOY-Qs"
+                title="Help Each Other"
+                allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+                loading="eager"
+              ></iframe>
+            </div>
+            <p class="video-fallback">
+              If the video does not play here,
+              <a
+                data-config-href="youtube.mainUrl"
+                href="https://www.youtube.com/watch?v=rquNRcOY-Qs"
+                target="_blank"
+                rel="noopener noreferrer"
+                >watch Help Each Other on YouTube</a
+              >.
+            </p>
+            <p class="video-short">
+              Prefer a quick 60-second version?
+              <a
+                data-config-href="youtube.shortUrl"
+                href="https://www.youtube.com/shorts/Xw22s78h6Go"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Watch the YouTube Short</a
+              >.
+            </p>
+          </div>
+
+          <div class="hero-rest">
             <p class="lede">
               <span data-config="brandName">Help Each Other</span> is neighbourly remote
               support for residents in retirement villages nationwide. Patient, plain-English
@@ -279,48 +318,6 @@
               <a class="btn btn-secondary" href="#villages">For Retirement Villages</a>
             </div>
           </div>
-        </div>
-
-        <div class="wrap hero-video" id="watch">
-          <div class="section-intro">
-            <p class="eyebrow">Watch first</p>
-            <h2 data-config="youtube.mainTitle">Help Each Other</h2>
-            <p>
-              A short, friendly introduction to calm remote tech support for retirement
-              villages across South Africa.
-            </p>
-          </div>
-          <div class="video-frame">
-            <iframe
-              data-youtube-embed
-              src="https://www.youtube-nocookie.com/embed/rquNRcOY-Qs"
-              title="Help Each Other"
-              allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen
-              loading="eager"
-            ></iframe>
-          </div>
-          <p class="video-fallback">
-            If the video does not play here,
-            <a
-              data-config-href="youtube.mainUrl"
-              href="https://www.youtube.com/watch?v=rquNRcOY-Qs"
-              target="_blank"
-              rel="noopener noreferrer"
-              >watch Help Each Other on YouTube</a
-            >.
-          </p>
-          <p class="video-short">
-            Prefer a quick 60-second version?
-            <a
-              data-config-href="youtube.shortUrl"
-              href="https://www.youtube.com/shorts/Xw22s78h6Go"
-              target="_blank"
-              rel="noopener noreferrer"
-              >Watch the YouTube Short</a
-            >.
-          </p>
         </div>
       </section>
 
