@@ -173,8 +173,10 @@
 
       .btn {
         display: flex;
+        flex-direction: column;
         align-items: center;
         justify-content: center;
+        gap: 2px;
         width: 100%;
         min-height: 64px;
         padding: 16px 18px;
@@ -186,7 +188,15 @@
         line-height: 1.3;
         text-align: center;
         text-decoration: none;
-        overflow-wrap: anywhere;
+        overflow-wrap: break-word;
+      }
+
+      .btn-detail {
+        font-weight: 800;
+      }
+
+      .nowrap {
+        white-space: nowrap;
       }
 
       .btn-whatsapp {
@@ -250,6 +260,14 @@
         .skip-link {
           font-size: 1.5rem;
         }
+
+        .btn-whatsapp,
+        .btn-call,
+        .btn-email {
+          flex-direction: row;
+          flex-wrap: wrap;
+          gap: 0 0.4em;
+        }
       }
     </style>
   </head>
@@ -272,19 +290,19 @@
             class="btn btn-whatsapp"
             data-simple-whatsapp
             href="https://wa.me/27824439138?text=Hi%20Brent%2C%20I%20would%20like%20some%20tech%20help"
-            >WhatsApp Brent — 082 443 9138</a
+            ><span>WhatsApp Brent —</span> <span class="btn-detail nowrap">082 443 9138</span></a
           >
           <a
             class="btn btn-call"
             data-config-href="phoneTel"
             href="tel:+27824439138"
-            >Call Brent — 082 443 9138</a
+            ><span>Call Brent —</span> <span class="btn-detail nowrap">082 443 9138</span></a
           >
           <a
             class="btn btn-email"
             data-config-href="email"
             href="mailto:hello@helpeachother.world"
-            >Email Brent — hello@helpeachother.world</a
+            ><span>Email Brent —</span> <span class="btn-detail">hello@<wbr />helpeachother.world</span></a
           >
         </nav>
 
@@ -340,19 +358,19 @@
               class="btn btn-whatsapp"
               data-simple-whatsapp
               href="https://wa.me/27824439138?text=Hi%20Brent%2C%20I%20would%20like%20some%20tech%20help"
-              >WhatsApp Brent — 082 443 9138</a
+              ><span>WhatsApp Brent —</span> <span class="btn-detail nowrap">082 443 9138</span></a
             >
             <a
               class="btn btn-call"
               data-config-href="phoneTel"
               href="tel:+27824439138"
-              >Call Brent — 082 443 9138</a
+              ><span>Call Brent —</span> <span class="btn-detail nowrap">082 443 9138</span></a
             >
             <a
               class="btn btn-email"
               data-config-href="email"
               href="mailto:hello@helpeachother.world"
-              >Email Brent — hello@helpeachother.world</a
+              ><span>Email Brent —</span> <span class="btn-detail">hello@<wbr />helpeachother.world</span></a
             >
           </nav>
         </section>
