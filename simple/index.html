@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Help Each Other — Simple Tech Help | Brent Gray</title>
+    <meta
+      name="description"
+      content="Large-print, easy-to-read tech help for retirement village residents across South Africa. Deal directly with Brent Gray in West Beach, Cape Town. WhatsApp or call 082 443 9138."
+    />
+    <link rel="canonical" href="https://helpeachother.world/simple/" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#1B4D3E" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Help Each Other" />
+    <meta property="og:locale" content="en_ZA" />
+    <meta property="og:url" content="https://helpeachother.world/simple/" />
+    <meta property="og:title" content="Help Each Other — Simple Tech Help" />
+    <meta
+      property="og:description"
+      content="Calm, patient tech help for retirement village residents. Deal directly with Brent Gray. WhatsApp or call 082 443 9138. Plain English, no jargon, no rushing."
+    />
+    <meta property="og:image" content="https://helpeachother.world/og.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Help Each Other — simple tech help for retirement village residents"
+    />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Help Each Other — Simple Tech Help" />
+    <meta
+      name="twitter:description"
+      content="Calm, patient tech help for retirement village residents. Deal directly with Brent Gray. WhatsApp or call 082 443 9138."
+    />
+    <meta name="twitter:image" content="https://helpeachother.world/og.jpg" />
+
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="../favicon.ico" sizes="any" />
+
+    <style>
+      :root {
+        --cream: #f8f5ef;
+        --forest: #1b4d3e;
+        --forest-deep: #12352b;
+        --ink: #102820;
+        --white: #ffffff;
+        --border: #1b4d3e;
+        --focus: #0b3d8c;
+        --max: 640px;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        font-size: 100%;
+        -webkit-text-size-adjust: 100%;
+        text-size-adjust: 100%;
+      }
+
+      body {
+        margin: 0;
+        background: var(--cream);
+        color: var(--ink);
+        font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+        font-size: 1.375rem; /* 22px */
+        line-height: 1.6;
+        font-weight: 500;
+      }
+
+      .skip-link {
+        position: absolute;
+        left: 12px;
+        top: 0;
+        z-index: 10;
+        background: var(--forest);
+        color: var(--white);
+        padding: 14px 18px;
+        font-size: 1.375rem;
+        font-weight: 700;
+        text-decoration: none;
+        transform: translateY(-120%);
+      }
+
+      .skip-link:focus {
+        transform: none;
+        top: 12px;
+      }
+
+      :focus-visible {
+        outline: 4px solid var(--focus);
+        outline-offset: 3px;
+      }
+
+      .page {
+        width: min(100%, var(--max));
+        margin: 0 auto;
+        padding: 28px 20px 48px;
+      }
+
+      h1,
+      h2 {
+        color: var(--forest);
+        line-height: 1.25;
+        font-weight: 800;
+        letter-spacing: -0.01em;
+      }
+
+      h1 {
+        margin: 0 0 16px;
+        font-size: 2.25rem; /* 36px */
+      }
+
+      h2 {
+        margin: 0 0 14px;
+        font-size: 2rem; /* 32px */
+      }
+
+      p {
+        margin: 0 0 16px;
+      }
+
+      strong {
+        font-weight: 800;
+        color: var(--forest-deep);
+      }
+
+      .intro {
+        margin-bottom: 8px;
+      }
+
+      .card {
+        background: var(--white);
+        border: 3px solid var(--border);
+        border-radius: 16px;
+        padding: 22px 20px;
+        margin: 28px 0 0;
+      }
+
+      .help-list,
+      .plain-list,
+      .steps {
+        margin: 0;
+        padding: 0 0 0 1.3em;
+      }
+
+      .help-list li,
+      .plain-list li,
+      .steps li {
+        margin: 0 0 12px;
+        padding-left: 0.2em;
+      }
+
+      .help-list li:last-child,
+      .plain-list li:last-child,
+      .steps li:last-child {
+        margin-bottom: 0;
+      }
+
+      .contact-block {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        margin: 24px 0 8px;
+      }
+
+      .btn {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 2px;
+        width: 100%;
+        min-height: 64px;
+        padding: 16px 18px;
+        border-radius: 14px;
+        border: 3px solid var(--forest);
+        font: inherit;
+        font-size: 1.375rem; /* 22px */
+        font-weight: 800;
+        line-height: 1.3;
+        text-align: center;
+        text-decoration: none;
+        overflow-wrap: break-word;
+      }
+
+      .btn-detail {
+        font-weight: 800;
+      }
+
+      .nowrap {
+        white-space: nowrap;
+      }
+
+      .btn-whatsapp {
+        background: var(--forest);
+        color: var(--white);
+        border-color: var(--forest);
+      }
+
+      .btn-whatsapp:hover,
+      .btn-whatsapp:focus-visible {
+        background: var(--forest-deep);
+        border-color: var(--forest-deep);
+        color: var(--white);
+      }
+
+      .btn-call,
+      .btn-email,
+      .btn-fullsite {
+        background: var(--white);
+        color: var(--forest);
+      }
+
+      .btn-call:hover,
+      .btn-email:hover,
+      .btn-fullsite:hover,
+      .btn-call:focus-visible,
+      .btn-email:focus-visible,
+      .btn-fullsite:focus-visible {
+        background: #e7f0ec;
+        color: var(--forest-deep);
+      }
+
+      .fullsite-wrap {
+        margin-top: 32px;
+      }
+
+      .footer-note {
+        margin: 28px 0 0;
+        color: var(--forest);
+        font-weight: 700;
+      }
+
+      @media (min-width: 480px) {
+        body {
+          font-size: 1.5rem; /* 24px */
+        }
+
+        h1 {
+          font-size: 2.5rem; /* 40px */
+        }
+
+        h2 {
+          font-size: 2.125rem; /* 34px */
+        }
+
+        .page {
+          padding: 36px 24px 56px;
+        }
+
+        .btn,
+        .skip-link {
+          font-size: 1.5rem;
+        }
+
+        .btn-whatsapp,
+        .btn-call,
+        .btn-email {
+          flex-direction: row;
+          flex-wrap: wrap;
+          gap: 0 0.4em;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="page">
+      <header>
+        <h1>Help Each Other — Simple Tech Help</h1>
+        <p class="intro">
+          Calm, patient tech help for retirement village residents across South
+          Africa. You deal directly with <strong>Brent Gray</strong> (West Beach,
+          Cape Town). Plain English, no jargon, no rushing.
+        </p>
+      </header>
+
+      <main id="main">
+        <nav class="contact-block" aria-label="Contact Brent">
+          <a
+            class="btn btn-whatsapp"
+            data-simple-whatsapp
+            href="https://wa.me/27824439138?text=Hi%20Brent%2C%20I%20would%20like%20some%20tech%20help"
+            ><span>WhatsApp Brent —</span> <span class="btn-detail nowrap">082 443 9138</span></a
+          >
+          <a
+            class="btn btn-call"
+            data-config-href="phoneTel"
+            href="tel:+27824439138"
+            ><span>Call Brent —</span> <span class="btn-detail nowrap">082 443 9138</span></a
+          >
+          <a
+            class="btn btn-email"
+            data-config-href="email"
+            href="mailto:hello@helpeachother.world"
+            ><span>Email Brent —</span> <span class="btn-detail">hello@<wbr />helpeachother.world</span></a
+          >
+        </nav>
+
+        <section class="card" aria-labelledby="helps-heading">
+          <h2 id="helps-heading">What Brent helps with</h2>
+          <ul class="help-list">
+            <li>Phones, tablets &amp; laptops</li>
+            <li>WhatsApp &amp; email</li>
+            <li>Wi-Fi, printers &amp; smart TVs</li>
+            <li>Spotting online &amp; WhatsApp scams</li>
+            <li>Friendly help getting to know AI</li>
+          </ul>
+        </section>
+
+        <section class="card" aria-labelledby="how-heading">
+          <h2 id="how-heading">How it works</h2>
+          <ol class="steps">
+            <li>Message or call Brent on WhatsApp in your own words.</li>
+            <li>
+              Safe screen-sharing via AnyDesk only when you open and accept it
+              yourself — you watch everything and can stop anytime.
+            </li>
+          </ol>
+        </section>
+
+        <section class="card" aria-labelledby="where-heading">
+          <h2 id="where-heading">Where &amp; when</h2>
+          <ul class="plain-list">
+            <li>Remote help nationwide across South Africa.</li>
+            <li>In-person house visits within 15 km of West Beach, Cape Town.</li>
+            <li>Weekdays, 10:00–15:00.</li>
+          </ul>
+        </section>
+
+        <section class="card" aria-labelledby="pricing-heading">
+          <h2 id="pricing-heading">Simple pricing</h2>
+          <ul class="plain-list">
+            <li>Remote session: R500 for 30 minutes, then R900 per hour.</li>
+            <li>Local house visit: R1,100 for the first hour.</li>
+            <li>Full price agreed before we start. No VAT added.</li>
+            <li>
+              One free pay-it-forward slot each week for someone who genuinely
+              can't pay in cash.
+            </li>
+          </ul>
+        </section>
+
+        <section class="card" aria-labelledby="contact-again-heading">
+          <h2 id="contact-again-heading">Contact Brent</h2>
+          <p>You can reach Brent in any of these ways:</p>
+          <nav class="contact-block" aria-label="Contact Brent again">
+            <a
+              class="btn btn-whatsapp"
+              data-simple-whatsapp
+              href="https://wa.me/27824439138?text=Hi%20Brent%2C%20I%20would%20like%20some%20tech%20help"
+              ><span>WhatsApp Brent —</span> <span class="btn-detail nowrap">082 443 9138</span></a
+            >
+            <a
+              class="btn btn-call"
+              data-config-href="phoneTel"
+              href="tel:+27824439138"
+              ><span>Call Brent —</span> <span class="btn-detail nowrap">082 443 9138</span></a
+            >
+            <a
+              class="btn btn-email"
+              data-config-href="email"
+              href="mailto:hello@helpeachother.world"
+              ><span>Email Brent —</span> <span class="btn-detail">hello@<wbr />helpeachother.world</span></a
+            >
+          </nav>
+        </section>
+
+        <p class="fullsite-wrap">
+          <a class="btn btn-fullsite" href="../">View the full website →</a>
+        </p>
+      </main>
+
+      <p class="footer-note">Help Each Other · helpeachother.world</p>
+    </div>
+
+    <script src="../config.js"></script>
+    <script>
+      (function () {
+        var config = window.SITE_CONFIG || {};
+        var whatsappHref =
+          "https://wa.me/27824439138?text=Hi%20Brent%2C%20I%20would%20like%20some%20tech%20help";
+
+        document.querySelectorAll("[data-simple-whatsapp]").forEach(function (el) {
+          el.setAttribute("href", whatsappHref);
+        });
+
+        if (config.phoneTel) {
+          document.querySelectorAll('[data-config-href="phoneTel"]').forEach(function (el) {
+            el.setAttribute("href", config.phoneTel);
+          });
+        }
+
+        if (config.email) {
+          document.querySelectorAll('[data-config-href="email"]').forEach(function (el) {
+            el.setAttribute("href", "mailto:" + config.email);
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>
